@@ -1,0 +1,16 @@
+{
+  "hooks": {
+    "UserPromptSubmit": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "bash \"${CLAUDE_PLUGIN_ROOT}/scripts/load-clean-code.sh\"",
+            "timeout": 5,
+            "statusMessage": "Loading clean code principles..."
+          }
+        ]
+      }
+    ]
+  }
+}
